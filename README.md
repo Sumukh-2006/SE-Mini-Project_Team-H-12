@@ -9,7 +9,7 @@ Built with C++17 and SQLite for the Software Engineering mini-project, Team H-12
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://sqlite.org/)
 [![CMake](https://img.shields.io/badge/Build-CMake-064F8C?logo=cmake&logoColor=white)](https://cmake.org/)
-[![CI](https://github.com/Sumukh-2006/SE-Mini-Project_Team-H-12/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sumukh-2006/SE-Mini-Project_Team-H-12/actions/workflows/ci.yml)
+
 
 </div>
 
